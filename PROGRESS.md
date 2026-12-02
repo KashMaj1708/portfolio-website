@@ -68,6 +68,13 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - After the interactive session ended, port 4173 no longer had a preview listener. A sandboxed restart failed because Vite could not read the config's parent path; relaunched the preview in a hidden process with approved workspace access. The page, WebP image, and resume now each return HTTP 200.
 - Git rejected the workspace ownership at first. Used a repository-scoped `safe.directory` config; Git then required elevated write access to `.git`, which the reviewer allowed. No global Git safety setting was changed.
 
+### Follow-up content and style changes
+
+- Updated About, Projects, Toolkit, and Contact section headings and revised the second About paragraph in `src/data/content.ts`.
+- Removed the hero portrait's grayscale filter, filter transition, and hover color rule in `styles/global.css`. Preserved the circle, aspect ratio, and object fit.
+- Ran `npm ci && npm run build` successfully. Checked the generated JavaScript and CSS for all five requested copy/photo changes, confirmed no em dash in the site copy, and confirmed `render.yaml` is unchanged.
+- Changes are ready to commit and push. ETA: about 2 minutes.
+
 ## Current blockers
 
 - Responsive viewport screenshot checks are the only remaining validation item. Computer Use stopped at the browser URL check; the local Vite preview is available at `http://127.0.0.1:4173/`.

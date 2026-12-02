@@ -11,7 +11,7 @@ export const profile = {
   intro: "I'm Kashyap, an engineer in New York building RL environments, verifiers and evals for LLM agents, and the systems underneath them.",
   about: [
     "I work where RL meets real software: building the environments, verifiers and graders that decide whether an LLM's answer actually counts. At Stony Brook's LUNR Lab I post-train models with GRPO on molecular design, where correctness rewards come from deterministic RDKit checks instead of an LLM judge.",
-    'Before that I spent two years at eQ Technologic, my company before grad school, building enterprise data connectors for aerospace and defense clients, and I interned at Meta on subscription and payments infrastructure. GordianBench came out of that systems background: a benchmark that grades coding agents on real distributed-systems bugs under fault injection.',
+    'Before that I spent two years at eQ Technologic, my company before grad school, building enterprise data connectors, and I interned at Meta on subscription and payments infrastructure. GordianBench came out of that systems background: a benchmark that grades coding agents on real distributed-systems bugs under fault injection.',
   ],
   stats: [
     { value: '3+', label: 'Years of experience' },
@@ -68,12 +68,12 @@ export const navigation = [
 ]
 
 export const sectionCopy = {
-  about: { number: '01', label: 'About', title: 'Engineering for answers that hold up.', id: 'about-title' },
+  about: { number: '01', label: 'About', title: 'Engineering for reliable answers.', id: 'about-title' },
   experience: { number: '02', label: 'Experience', title: 'Where I have built.', id: 'experience-title' },
-  projects: { number: '03', label: 'Selected work', title: 'Projects built to test the real thing.', id: 'projects-title' },
-  skills: { number: '04', label: 'Toolkit', title: 'Tools I reach for.', id: 'skills-title' },
+  projects: { number: '03', label: 'Selected work', title: 'Projects', id: 'projects-title' },
+  skills: { number: '04', label: 'Toolkit', title: 'Tools', id: 'skills-title' },
   resume: { number: '05', label: 'Resume', title: 'A closer look at my experience.', id: 'resume-title' },
-  contact: { number: '06', label: 'Contact', title: "Let's build something that's hard to fake.", id: 'contact-title' },
+  contact: { number: '06', label: 'Contact', title: "Let's build something", id: 'contact-title' },
 }
 
 export const uiCopy = {
