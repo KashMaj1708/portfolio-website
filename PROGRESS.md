@@ -11,7 +11,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - [x] Read `CODEX_PROMPT.md` and inspect `assets/`.
 - [x] Open and study `assets/design-reference.jpg` before writing CSS.
 - [x] Confirm Node, npm, and Git are available.
-- [ ] Resolve README based copy for the two projects whose README sources were unavailable.
+- [ ] Resolve README based copy for the two projects whose README sources were unavailable (both remain hidden).
 - [x] Scaffold application, content data, components, styling, and assets.
 - [x] Add Render deployment file and README.
 - [x] Install dependencies, build, and verify local preview serves the page and key assets.
@@ -29,12 +29,12 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - A first-pass `git status` / `git remote` inspection failed because `.git` does not exist yet. No files were changed by that check.
 - Added Vite/React/TypeScript scaffolding, data-driven content, responsive page sections, CSS, public resume and portrait copies, metadata, Render config, and README.
 - The first sandboxed `npm install` waited without output and was stopped. Retried with package-install approval; it succeeded and produced `package-lock.json`.
-- First build exposed missing React type declarations (`@types/react`, `@types/react-dom`). Added both as dev dependencies. The retry build is pending.
+- First build exposed missing React type declarations (`@types/react`, `@types/react-dom`). Added both as dev dependencies; the clean production build now passes.
 - Installed `sharp` as a dev dependency to create the requested WebP portrait variant.
 - `npm` reported 2 dependency audit findings (1 moderate, 1 high). The attempted registry audit endpoint failed, so advisory details are unavailable at this time.
-- GitHub source lookup opened CodeReviewML's repository and showed its README summary: it fine-tunes CodeLlama-7B with QLoRA to generate code review comments from diffs. The Viam README click and Verus-IronRSL page were inaccessible, so the Viam sentence remains from the supplied brief and Verus-IronRSL remains an internal TODO with its card hidden.
+- GitHub source lookup opened CodeReviewML's repository and showed its README summary: it fine-tunes CodeLlama-7B with QLoRA to generate code review comments from diffs. The Viam README and Verus-IronRSL page were inaccessible; both remain internal TODOs with cards hidden.
 - Updated deployment requirements now specify Render only. Re-read the Deployment and Done means sections, removed the obsolete host config, and changed the README to Render-only steps.
-- The Viam README could not be verified, so its project is now an internal TODO and its card is hidden. CodeReviewML remains based on the repository summary; Verus-IronRSL is still an internal TODO with its card hidden.
+- CodeReviewML's description is based on the repository README summary.
 - Generated `public/images/profile-round.webp` with sharp, then removed sharp from dependencies because it is only needed for the one-off conversion. The committed asset is retained.
 - A TypeScript build found `replaceAll` exceeded the ES2020 lib target. Replaced it with a regular expression.
 - A normal sandboxed Vite build hit an access-denied while esbuild resolved `vite.config.ts`; the build passed when run with approved access.
@@ -43,7 +43,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Verified the built site serves HTTP 200, the WebP hero image serves as `image/webp`, and the resume PDF serves as `application/pdf`.
 - The project data includes two live links on `vercel.app` domains. These are the user-specified live project URLs, not deployment configuration.
 - Initialized Git on `main` and configured `origin` as the requested GitHub repository.
-- Committed scaffold and data (`df6fa78`) and responsive layout and sections (`ad3d3c7`). The remaining documentation and Render config commit is next.
+- Created commits for scaffold and content (`df6fa78`), responsive layout and sections (`ad3d3c7`), Render config and docs (`3e3517e`), source-only ignore rules (`45e4f04`), and the local brief ignore rule (`ade8be5`).
 - Kept the supplied working assets and existing TeX source in place locally, and excluded them from Git because the site already uses the selected public copies and does not render the original photo or reference image.
 - Kept `CODEX_PROMPT.md` in the workspace for future edits and excluded it from the published source repository.
 
@@ -51,7 +51,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
-- Remaining work: final Git hygiene commit and push. Estimated 3-8 minutes if GitHub authentication is available.
+- Remaining work: push to GitHub. Estimated 1-5 minutes if authentication is available.
 - Responsive screenshot checks remain unavailable because Computer Use could not open the existing Chrome session.
 
 ## Issues and fixes
