@@ -1,0 +1,66 @@
+# Portfolio build progress
+
+Last updated: 2026-12-02 (America/New_York)
+
+## Goal
+
+Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PROMPT.md`, including resume and supplied image assets, metadata, Render deployment configuration, and clear instructions for future content edits.
+
+## Status
+
+- [x] Read `CODEX_PROMPT.md` and inspect `assets/`.
+- [x] Open and study `assets/design-reference.jpg` before writing CSS.
+- [x] Confirm Node, npm, and Git are available.
+- [ ] Resolve README based copy for the two projects whose README sources were unavailable.
+- [x] Scaffold application, content data, components, styling, and assets.
+- [x] Add Render deployment file and README.
+- [x] Install dependencies, build, and verify local preview serves the page and key assets.
+- [x] Initialize Git on `main`, configure the requested remote, and create logical commits.
+- [ ] Push `main` to the requested repository if authentication permits.
+
+## Work log
+
+### 2026-12-02
+
+- Inspected the design reference. It shows a white background, compact thin-rule header, high-contrast serif hero, a centered circular monochrome portrait, sparse supporting copy, and orange rounded tags.
+- Confirmed the expected supplied assets are present: portrait PNGs, original photo, reference image, and resume PDF. The original and reference image will stay out of the shipped build.
+- Confirmed `node`, `npm`, and `git` are available.
+- Initial Git inspection reports that this folder is not currently a Git repository. I will initialize it as requested after implementation.
+- A first-pass `git status` / `git remote` inspection failed because `.git` does not exist yet. No files were changed by that check.
+- Added Vite/React/TypeScript scaffolding, data-driven content, responsive page sections, CSS, public resume and portrait copies, metadata, Render config, and README.
+- The first sandboxed `npm install` waited without output and was stopped. Retried with package-install approval; it succeeded and produced `package-lock.json`.
+- First build exposed missing React type declarations (`@types/react`, `@types/react-dom`). Added both as dev dependencies. The retry build is pending.
+- Installed `sharp` as a dev dependency to create the requested WebP portrait variant.
+- `npm` reported 2 dependency audit findings (1 moderate, 1 high). The attempted registry audit endpoint failed, so advisory details are unavailable at this time.
+- GitHub source lookup opened CodeReviewML's repository and showed its README summary: it fine-tunes CodeLlama-7B with QLoRA to generate code review comments from diffs. The Viam README click and Verus-IronRSL page were inaccessible, so the Viam sentence remains from the supplied brief and Verus-IronRSL remains an internal TODO with its card hidden.
+- Updated deployment requirements now specify Render only. Re-read the Deployment and Done means sections, removed the obsolete host config, and changed the README to Render-only steps.
+- The Viam README could not be verified, so its project is now an internal TODO and its card is hidden. CodeReviewML remains based on the repository summary; Verus-IronRSL is still an internal TODO with its card hidden.
+- Generated `public/images/profile-round.webp` with sharp, then removed sharp from dependencies because it is only needed for the one-off conversion. The committed asset is retained.
+- A TypeScript build found `replaceAll` exceeded the ES2020 lib target. Replaced it with a regular expression.
+- A normal sandboxed Vite build hit an access-denied while esbuild resolved `vite.config.ts`; the build passed when run with approved access.
+- Tried the browser preview through Computer Use, but its browser host stopped the session because it could not determine the current Chrome URL with enough confidence. No viewport inspection was completed.
+- First `npm ci` failed to unlink the esbuild binary while the local preview server was still running; stopped the server and reran the exact clean install successfully. `npm ci && npm run build` passed afterward.
+- Verified the built site serves HTTP 200, the WebP hero image serves as `image/webp`, and the resume PDF serves as `application/pdf`.
+- The project data includes two live links on `vercel.app` domains. These are the user-specified live project URLs, not deployment configuration.
+- Initialized Git on `main` and configured `origin` as the requested GitHub repository.
+- Committed scaffold and data (`df6fa78`) and responsive layout and sections (`ad3d3c7`). The remaining documentation and Render config commit is next.
+
+## Remaining work and ETA
+
+- Implementation and documentation: complete.
+- Clean install and production build: complete.
+- Remaining work: commit Render config and docs, then push. Estimated 3-8 minutes if GitHub authentication is available.
+- Responsive screenshot checks remain unavailable because Computer Use could not open the existing Chrome session.
+
+## Issues and fixes
+
+- React type declaration failure in the initial TypeScript build: fixed by adding `@types/react` and `@types/react-dom`.
+- Initial sandboxed dependency install did not complete within roughly 90 seconds and did not print progress. Retried with approved package installation; it succeeded.
+- npm reports one moderate and one high vulnerability. `npm audit fix` could not remediate them without `--force`, which would upgrade Vite to 8 and break the current major version. No force upgrade was applied.
+- `npm ci` initially failed because the running preview process held `esbuild.exe`; stopped preview and reran. Clean install and build passed.
+- Computer Use could not determine the current Chrome URL and terminated the browser activity. Desktop viewport review is unverified.
+- Git rejected the workspace ownership at first. Used a repository-scoped `safe.directory` config; Git then required elevated write access to `.git`, which the reviewer allowed. No global Git safety setting was changed.
+
+## Current blockers
+
+- Responsive viewport checks are blocked by Computer Use browser-host failure. All other remaining work is available from the workspace; push may require GitHub credentials.
