@@ -44,12 +44,13 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - The project data includes two live links on `vercel.app` domains. These are the user-specified live project URLs, not deployment configuration.
 - Initialized Git on `main` and configured `origin` as the requested GitHub repository.
 - Committed scaffold and data (`df6fa78`) and responsive layout and sections (`ad3d3c7`). The remaining documentation and Render config commit is next.
+- Kept the supplied working assets and existing TeX source in place locally, and excluded them from Git because the site already uses the selected public copies and does not render the original photo or reference image.
 
 ## Remaining work and ETA
 
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
-- Remaining work: commit Render config and docs, then push. Estimated 3-8 minutes if GitHub authentication is available.
+- Remaining work: final Git hygiene commit and push. Estimated 3-8 minutes if GitHub authentication is available.
 - Responsive screenshot checks remain unavailable because Computer Use could not open the existing Chrome session.
 
 ## Issues and fixes
