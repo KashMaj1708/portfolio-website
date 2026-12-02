@@ -65,6 +65,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - `npm ci` initially failed because the running preview process held `esbuild.exe`; stopped preview and reran. Clean install and build passed.
 - Computer Use could not determine the current Chrome URL and terminated the browser activity. Desktop viewport review is unverified.
 - The VS Code CLI could not list installed extensions because it was denied access to `%APPDATA%\Code\User`. The Vite preview is running at `http://127.0.0.1:4173/` and its page and assets returned HTTP 200.
+- After the interactive session ended, port 4173 no longer had a preview listener. A sandboxed restart failed because Vite could not read the config's parent path; relaunched the preview in a hidden process with approved workspace access. The page, WebP image, and resume now each return HTTP 200.
 - Git rejected the workspace ownership at first. Used a repository-scoped `safe.directory` config; Git then required elevated write access to `.git`, which the reviewer allowed. No global Git safety setting was changed.
 
 ## Current blockers
