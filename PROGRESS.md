@@ -35,6 +35,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - GitHub source lookup opened CodeReviewML's repository and showed its README summary: it fine-tunes CodeLlama-7B with QLoRA to generate code review comments from diffs. The Viam README and Verus-IronRSL page were inaccessible; both remain internal TODOs with cards hidden.
 - Updated deployment requirements now specify Render only. Re-read the Deployment and Done means sections, removed the obsolete host config, and changed the README to Render-only steps.
 - CodeReviewML's description is based on the repository README summary.
+- Final copy review moved navigation, section headings, and remaining UI labels into `src/data/content.ts`, so text changes do not require editing components.
 - Generated `public/images/profile-round.webp` with sharp, then removed sharp from dependencies because it is only needed for the one-off conversion. The committed asset is retained.
 - A TypeScript build found `replaceAll` exceeded the ES2020 lib target. Replaced it with a regular expression.
 - A normal sandboxed Vite build hit an access-denied while esbuild resolved `vite.config.ts`; the build passed when run with approved access.
@@ -53,6 +54,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
 - Implementation, clean install, production build, preview asset checks, commits, and push: complete.
+- Rebuilt successfully after the final content-data update; one small commit and push remain for that final adjustment.
 - Responsive screenshot checks remain unverified because Computer Use could not open the existing Chrome session.
 
 ## Issues and fixes

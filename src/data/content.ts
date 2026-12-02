@@ -1,5 +1,7 @@
 export const profile = {
   name: 'Kashyap Majumdar',
+  firstName: 'Kashyap',
+  lastName: 'Majumdar',
   location: 'New York, NY',
   availability: 'Open to relocate',
   email: 'kashyapmajumdar1708@gmail.com',
@@ -56,3 +58,50 @@ export const skillGroups = [
   { title: 'Languages', skills: ['Python', 'Go', 'C++', 'Java', 'TypeScript'] },
   { title: 'Infra', skills: ['Docker', 'Kubernetes', 'AWS', 'GCP', 'Kafka', 'PostgreSQL', 'Redis', 'CI/CD'] },
 ]
+
+export const navigation = [
+  { label: 'About', href: '#about' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Resume', href: '#resume' },
+  { label: 'Contact', href: '#contact' },
+]
+
+export const sectionCopy = {
+  about: { number: '01', label: 'About', title: 'Engineering for answers that hold up.', id: 'about-title' },
+  experience: { number: '02', label: 'Experience', title: 'Where I have built.', id: 'experience-title' },
+  projects: { number: '03', label: 'Selected work', title: 'Projects built to test the real thing.', id: 'projects-title' },
+  skills: { number: '04', label: 'Toolkit', title: 'Tools I reach for.', id: 'skills-title' },
+  resume: { number: '05', label: 'Resume', title: 'A closer look at my experience.', id: 'resume-title' },
+  contact: { number: '06', label: 'Contact', title: "Let's build something that's hard to fake.", id: 'contact-title' },
+}
+
+export const uiCopy = {
+  skipToContent: 'Skip to content',
+  homeLabel: 'Kashyap Majumdar, home',
+  mainNavigation: 'Main navigation',
+  mobileNavigation: 'Mobile navigation',
+  openMenu: 'Open navigation menu',
+  closeMenu: 'Close navigation menu',
+  hireMe: 'Hire me',
+  heroTitle: ['ML & RL', 'Systems', 'Engineer'],
+  openToWork: 'Open to work',
+  education: 'Education',
+  photoAlt: 'Kashyap Majumdar',
+  socialGitHub: 'GitHub',
+  socialLinkedIn: 'LinkedIn',
+  email: 'Email',
+  openResume: 'Open resume in a new tab',
+  moreProjects: 'More projects',
+  viewProject: 'View project',
+  liveProject: 'Live',
+  viewProjectOnGitHub: 'View {project} on GitHub',
+  downloadResume: 'Download resume',
+  openResumeLink: 'Open in new tab',
+  resumePreviewLabel: 'Kashyap Majumdar resume preview',
+  pdfFallback: 'Your browser cannot display this PDF.',
+  copyEmail: 'Copy email address',
+  emailCopied: 'Email copied',
+  footerCopyright: '© 2026 Kashyap Majumdar',
+  backToTop: 'Back to top ↑',
+}
