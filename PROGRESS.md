@@ -56,7 +56,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Clean install and production build: complete.
 - Implementation, clean install, production build, preview asset checks, commits, and push: complete.
 - Hero stat implementation, clean install and production build, and responsive checks at 375px and 1440px: complete.
-- Commit and push for the hero stat update: final remaining step, ETA under 2 minutes.
+- Hero stat update committed and pushed to `origin main` in `e01a19b`.
 
 ## Issues and fixes
 
@@ -83,8 +83,8 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Kept the two stat columns aligned on desktop and mobile. Chrome DevTools responsive mode showed both stats on the aligned row at 375px and 1440px.
 - Ran `npm ci && npm run build` successfully before the viewport checks. Build output includes the requested stat values, destinations, and labels.
 - Source check found no em dash characters in `src/data/content.ts` or `src/App.tsx`. No unrelated files were changed beyond this progress log.
-- Commit and push to `origin main` are the remaining steps. ETA: under 2 minutes.
+- Commit `e01a19b` (`Update hero stat links`) was pushed successfully to `origin main`.
 
 ## Current blockers
 
-- None. Local preview is available at `http://127.0.0.1:4173/`; the requested responsive checks are complete.
+- None. Local preview is available at `http://127.0.0.1:4173/`; the requested responsive checks are complete and `origin main` is updated.
