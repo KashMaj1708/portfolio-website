@@ -45,6 +45,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Initialized Git on `main` and configured `origin` as the requested GitHub repository.
 - Committed scaffold and data (`df6fa78`) and responsive layout and sections (`ad3d3c7`). The remaining documentation and Render config commit is next.
 - Kept the supplied working assets and existing TeX source in place locally, and excluded them from Git because the site already uses the selected public copies and does not render the original photo or reference image.
+- Kept `CODEX_PROMPT.md` in the workspace for future edits and excluded it from the published source repository.
 
 ## Remaining work and ETA
 

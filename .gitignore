@@ -5,3 +5,4 @@ dist
 *.tsbuildinfo
 /assets/
 *.tex
+/CODEX_PROMPT.md
