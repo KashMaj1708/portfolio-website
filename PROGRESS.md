@@ -46,6 +46,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Initialized Git on `main` and configured `origin` as the requested GitHub repository.
 - Created commits for scaffold and content (`df6fa78`), responsive layout and sections (`ad3d3c7`), Render config and docs (`3e3517e`), source-only ignore rules (`45e4f04`), and the local brief ignore rule (`ade8be5`).
 - Pushed `main` successfully to `origin`; the branch now tracks `origin/main`.
+- Moved navigation, section headings, and remaining UI labels into `src/data/content.ts`, rebuilt successfully, and pushed commit `c5184a7`.
 - Kept the supplied working assets and existing TeX source in place locally, and excluded them from Git because the site already uses the selected public copies and does not render the original photo or reference image.
 - Kept `CODEX_PROMPT.md` in the workspace for future edits and excluded it from the published source repository.
 
@@ -54,7 +55,6 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
 - Implementation, clean install, production build, preview asset checks, commits, and push: complete.
-- Rebuilt successfully after the final content-data update; one small commit and push remain for that final adjustment.
 - Responsive screenshot checks remain unverified because Computer Use could not open the existing Chrome session.
 
 ## Issues and fixes
