@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowDownToLine, ArrowUpRight, Check, Copy, Menu, X } from 'lucide-react'
+import { ArrowDown, ArrowDownToLine, ArrowUpRight, Check, Copy, Menu, X } from 'lucide-react'
 import { experience, featuredProjects, focusTags, navigation, profile, projects, sectionCopy, skillGroups, uiCopy } from './data/content'
 const visibleProjects = projects.filter((project) => !project.hidden)
 
@@ -51,7 +51,7 @@ function App() {
         <div className="hero-copy" data-reveal>
           <h1 id="hero-title">{uiCopy.heroTitle[0]}<br />{uiCopy.heroTitle[1]}<br />{uiCopy.heroTitle[2]}</h1>
           <svg className="zigzag" viewBox="0 0 250 12" aria-hidden="true"><path d="M1 6h8l5-4 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 4h8" /></svg>
-          <div className="stats">{profile.stats.map((stat) => <div className="stat" key={stat.label}><strong>{stat.value}</strong><span>{stat.label}</span></div>)}</div>
+          <div className="stats">{profile.stats.map((stat) => <div className={`stat stat-${stat.kind}`} key={stat.label}>{stat.kind === 'github' ? <a className="stat-github-link" href={stat.href} target={stat.target} rel={stat.rel} aria-label={stat.ariaLabel}><div className="stat-number"><strong>{stat.value}</strong></div><span className="stat-caption">{stat.label}<ArrowUpRight size={11} aria-hidden="true" /></span></a> : <><div className="stat-number"><strong>{stat.value}</strong><a className="stat-scroll-button" href={stat.href} aria-label={stat.ariaLabel}><ArrowDown size={12} aria-hidden="true" /></a></div><span className="stat-caption">{stat.label}</span></>}</div>)}</div>
         </div>
         <div className="hero-photo" data-reveal>
           <div className="photo-halo"><picture><source srcSet="/images/profile-round.webp" type="image/webp" /><img src="/images/profile-round.png" alt={uiCopy.photoAlt} width="1200" height="1200" fetchPriority="high" /></picture></div>

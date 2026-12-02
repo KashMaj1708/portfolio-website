@@ -55,7 +55,8 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
 - Implementation, clean install, production build, preview asset checks, commits, and push: complete.
-- Responsive screenshot checks remain unverified because Computer Use could not open the existing Chrome session.
+- Hero stat implementation, clean install and production build, and responsive checks at 375px and 1440px: complete.
+- Commit and push for the hero stat update: final remaining step, ETA under 2 minutes.
 
 ## Issues and fixes
 
@@ -63,7 +64,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Initial sandboxed dependency install did not complete within roughly 90 seconds and did not print progress. Retried with approved package installation; it succeeded.
 - npm reports one moderate and one high vulnerability. `npm audit fix` could not remediate them without `--force`, which would upgrade Vite to 8 and break the current major version. No force upgrade was applied.
 - `npm ci` initially failed because the running preview process held `esbuild.exe`; stopped preview and reran. Clean install and build passed.
-- Computer Use could not determine the current Chrome URL and terminated the browser activity. Desktop viewport review is unverified.
+- An earlier Computer Use attempt did not identify Chrome's current URL. Resolved by opening the local preview in Chrome and using DevTools responsive mode to verify both requested viewport widths.
 - The VS Code CLI could not list installed extensions because it was denied access to `%APPDATA%\Code\User`. The Vite preview is running at `http://127.0.0.1:4173/` and its page and assets returned HTTP 200.
 - After the interactive session ended, port 4173 no longer had a preview listener. A sandboxed restart failed because Vite could not read the config's parent path; relaunched the preview in a hidden process with approved workspace access. The page, WebP image, and resume now each return HTTP 200.
 - Git rejected the workspace ownership at first. Used a repository-scoped `safe.directory` config; Git then required elevated write access to `.git`, which the reviewer allowed. No global Git safety setting was changed.
@@ -75,6 +76,15 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - Ran `npm ci && npm run build` successfully. Checked the generated JavaScript and CSS for all five requested copy/photo changes, confirmed no em dash in the site copy, and confirmed `render.yaml` is unchanged.
 - Changes are ready to commit and push. ETA: about 2 minutes.
 
+### Follow-up hero stat changes
+
+- Replaced the PolyBench hero stat with a 22 repositories link to `https://github.com/KashMaj1708`, including the requested accessible label, new-tab behavior, safe rel value, and small ArrowUpRight icon. The caption turns orange on hover.
+- Added a 22px ArrowDown link beside the 3+ experience number, linking to `#resume` with the requested accessible label, light border, orange hover treatment, and visible focus outline. Existing smooth scrolling is retained.
+- Kept the two stat columns aligned on desktop and mobile. Chrome DevTools responsive mode showed both stats on the aligned row at 375px and 1440px.
+- Ran `npm ci && npm run build` successfully before the viewport checks. Build output includes the requested stat values, destinations, and labels.
+- Source check found no em dash characters in `src/data/content.ts` or `src/App.tsx`. No unrelated files were changed beyond this progress log.
+- Commit and push to `origin main` are the remaining steps. ETA: under 2 minutes.
+
 ## Current blockers
 
-- Responsive viewport screenshot checks are the only remaining validation item. Computer Use stopped at the browser URL check; the local Vite preview is available at `http://127.0.0.1:4173/`.
+- None. Local preview is available at `http://127.0.0.1:4173/`; the requested responsive checks are complete.

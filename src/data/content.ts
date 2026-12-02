@@ -14,8 +14,8 @@ export const profile = {
     'Before that I spent two years at eQ Technologic, my company before grad school, building enterprise data connectors, and I interned at Meta on subscription and payments infrastructure. GordianBench came out of that systems background: a benchmark that grades coding agents on real distributed-systems bugs under fault injection.',
   ],
   stats: [
-    { value: '3+', label: 'Years of experience' },
-    { value: '125K', label: 'Tasks in PolyBench' },
+    { value: '3+', label: 'Years of experience', kind: 'resume', href: '#resume', ariaLabel: 'Scroll to resume' },
+    { value: '22', label: 'Repositories', kind: 'github', href: 'https://github.com/KashMaj1708', target: '_blank', rel: 'noopener noreferrer', ariaLabel: '22 repositories on GitHub' },
   ],
   education: [
     { degree: 'MS Computer Science', school: 'Stony Brook University', dates: '2024 to 2026', detail: 'GPA 3.7/4' },
