@@ -16,7 +16,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - [x] Add Render deployment file and README.
 - [x] Install dependencies, build, and verify local preview serves the page and key assets.
 - [x] Initialize Git on `main`, configure the requested remote, and create logical commits.
-- [ ] Push `main` to the requested repository if authentication permits.
+- [x] Push `main` to the requested repository.
 
 ## Work log
 
@@ -44,6 +44,7 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - The project data includes two live links on `vercel.app` domains. These are the user-specified live project URLs, not deployment configuration.
 - Initialized Git on `main` and configured `origin` as the requested GitHub repository.
 - Created commits for scaffold and content (`df6fa78`), responsive layout and sections (`ad3d3c7`), Render config and docs (`3e3517e`), source-only ignore rules (`45e4f04`), and the local brief ignore rule (`ade8be5`).
+- Pushed `main` successfully to `origin`; the branch now tracks `origin/main`.
 - Kept the supplied working assets and existing TeX source in place locally, and excluded them from Git because the site already uses the selected public copies and does not render the original photo or reference image.
 - Kept `CODEX_PROMPT.md` in the workspace for future edits and excluded it from the published source repository.
 
@@ -51,8 +52,8 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 
 - Implementation and documentation: complete.
 - Clean install and production build: complete.
-- Remaining work: push to GitHub. Estimated 1-5 minutes if authentication is available.
-- Responsive screenshot checks remain unavailable because Computer Use could not open the existing Chrome session.
+- Implementation, clean install, production build, preview asset checks, commits, and push: complete.
+- Responsive screenshot checks remain unverified because Computer Use could not open the existing Chrome session.
 
 ## Issues and fixes
 
@@ -61,8 +62,9 @@ Build the responsive Vite + React + TypeScript portfolio described in `CODEX_PRO
 - npm reports one moderate and one high vulnerability. `npm audit fix` could not remediate them without `--force`, which would upgrade Vite to 8 and break the current major version. No force upgrade was applied.
 - `npm ci` initially failed because the running preview process held `esbuild.exe`; stopped preview and reran. Clean install and build passed.
 - Computer Use could not determine the current Chrome URL and terminated the browser activity. Desktop viewport review is unverified.
+- The VS Code CLI could not list installed extensions because it was denied access to `%APPDATA%\Code\User`. The Vite preview is running at `http://127.0.0.1:4173/` and its page and assets returned HTTP 200.
 - Git rejected the workspace ownership at first. Used a repository-scoped `safe.directory` config; Git then required elevated write access to `.git`, which the reviewer allowed. No global Git safety setting was changed.
 
 ## Current blockers
 
-- Responsive viewport checks are blocked by Computer Use browser-host failure. All other remaining work is available from the workspace; push may require GitHub credentials.
+- Responsive viewport screenshot checks are the only remaining validation item. Computer Use stopped at the browser URL check; the local Vite preview is available at `http://127.0.0.1:4173/`.
